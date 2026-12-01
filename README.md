@@ -70,4 +70,4 @@ Python, TensorFlow/Keras, NumPy, Matplotlib, Seaborn, scikit-learn
 - Deploy with Streamlit or Flask
 
 ## Author
-Your Name - [GitHub](https://github.com/your-username)
+sujitkumar - [GitHub](https://github.com/your-username)
